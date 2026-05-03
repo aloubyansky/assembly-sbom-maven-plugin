@@ -1,0 +1,14 @@
+<component xmlns="http://maven.apache.org/plugins/maven-assembly-plugin/assembly/1.1.2">
+    <dependencySets>
+        <dependencySet>
+            <outputDirectory>/extra-lib</outputDirectory>
+            <scope>compile</scope>
+        </dependencySet>
+    </dependencySets>
+    <fileSets>
+        <fileSet>
+            <directory>src/main/resources/config</directory>
+            <outputDirectory>/conf</outputDirectory>
+        </fileSet>
+    </fileSets>
+</component>
